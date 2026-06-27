@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+# Build output
+circuit_simulator/build/
+circuit_simulator/dist/
+
+# Test/debug files
+circuit_simulator/test_sim/
+circuit_simulator/test*.cir
+circuit_simulator/test*.txt
+
+# VS C++ template (not used)
+EmulationProgram/
+
+# IDE
+.vs/
+*.suo
+*.user
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

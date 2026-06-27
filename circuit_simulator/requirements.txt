@@ -1,0 +1,19 @@
+# Circuit Simulator - Dependencies
+# 
+# Required:
+# - Python 3.8+
+# - tkinter (built-in, no pip needed)
+#
+# External tool required:
+# - ngspice (install separately)
+#   Download from: https://ngspice.sourceforge.io/download.html
+#   Or: winget install ngspice
+#   After installation, make sure 'ngspice' is in your PATH.
+#
+# All Python dependencies are built-in (tkinter).
+# No pip packages required for the basic version.
+#
+# Optional (for enhanced PyQt5 version):
+# PyQt5>=5.15.0
+# matplotlib>=3.5.0
+# numpy>=1.21.0
